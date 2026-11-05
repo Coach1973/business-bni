@@ -26,7 +26,7 @@ function fillPh(el){
   el.innerHTML=`<div class="ph-label"><b>${id} · 圖片待回填</b><span>${esc(meta.zh||"")}</span></div>`;
   el.setAttribute("role","img"); el.setAttribute("aria-label",meta.zh||id);
   const exts=["jpg","webp","png"]; let k=0;
-  const img=new Image(); img.alt=meta.zh||""; img.decoding="async"; img.loading="lazy";
+  const img=new Image(); img.alt=meta.zh||""; img.decoding="async";
   img.onload=()=>{el.appendChild(img);requestAnimationFrame(()=>el.classList.add("loaded"))};
   img.onerror=()=>{k++; if(k<exts.length) img.src=`images/${id}.${exts[k]}`};
   img.src=`images/${id}.${exts[0]}`;
