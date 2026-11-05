@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BNI 冷卻期標準話術 SOP ｜ 邀約 · 回訪 · 假設前提 互動教材</title>
+<meta name="description" content="離會未滿半年怎麼回應 BNI 邀約？身分判斷、可直接複製的 LINE 範本、協會過渡方案，加上邀約技巧、來賓回訪、假設前提三套互動教材。內容來源：大樹教練培訓內容。">
+<meta property="og:title" content="BNI 冷卻期標準話術 SOP — 不落人口實，也不停下生意">
+<meta property="og:description" content="一條鐵律、三種身分、可直接複製的 LINE 範本與三套互動教材。">
+<meta property="og:image" content="images/IMG-027.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4eee3; --paper-2:#ebe3d4; --card:#fffdf8; --ink:#1d1a16; --ink-2:#4a443b; --ink-3:#6b6355;
+  --line:#d8cdb9; --red:#b3122e; --red-d:#8c0d23; --red-soft:#f6dde1;
+  --ice:#2c6e8f; --ice-d:#1d4f69; --ice-soft:#dcebf2; --frost:#eaf4f8;
+  --ok:#2f6b4f; --ok-soft:#dcefe4; --warn:#9a6a12; --warn-soft:#f5ead2;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --r:14px; --shadow:0 1px 0 rgba(29,26,22,.04),0 10px 30px -12px rgba(29,26,22,.18);
+  --max:1180px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#16130f;--paper-2:#1f1b16;--card:#221e18;--ink:#f2ece1;--ink-2:#d3cabb;--ink-3:#b0a694;--line:#3d362c;
+  --red:#e2445f;--red-d:#ff6b83;--red-soft:#3a1a20;--ice:#6fb3d4;--ice-d:#9fd0e6;--ice-soft:#173040;--frost:#142630;
+  --ok:#6cc095;--ok-soft:#173023;--warn:#e0b35a;--warn-soft:#33281a;--shadow:0 10px 30px -12px rgba(0,0,0,.6)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.75 var(--sans);-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(rgba(120,100,70,.07) 1px,transparent 1px);background-size:22px 22px}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.25;margin:0;letter-spacing:-.005em}
+p{margin:0 0 .8em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:200;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:8px}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:6px}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:22px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand b{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--red);color:#fff;font:900 20px var(--serif)}
+.brand span{font:900 22px var(--serif)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;background:none;padding:10px 16px;border-radius:999px;font-size:20px;font-weight:500;color:var(--ink-2);white-space:nowrap}
+.tab:hover{background:var(--paper-2)}
+.tab[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.present-btn{border:1.5px solid var(--ink);background:none;border-radius:999px;padding:8px 16px;font-size:20px;white-space:nowrap}
+.present-btn[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ---------- views + curtain (⑫) ---------- */
+.view{display:none}.view.on{display:block}
+.curtain{position:fixed;inset:0;z-index:120;visibility:hidden;background:var(--red);transform:translateY(100%);pointer-events:none;display:grid;place-items:center}
+.curtain span{color:#fff;font:900 clamp(34px,5vw,64px) var(--serif);opacity:0;transition:opacity .2s}
+.curtain.up,.curtain.out{visibility:visible}
+.curtain.up{transform:translateY(0);transition:transform .42s cubic-bezier(.7,0,.2,1)}
+.curtain.up span{opacity:1}
+.curtain.out{transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.eyebrow{font:700 20px/1.4 var(--sans);letter-spacing:.14em;color:var(--red);margin-bottom:18px}
+.hero h1{font-size:clamp(44px,6.2vw,84px);font-weight:900;line-height:1.08}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .sub{font:700 clamp(26px,2.8vw,34px)/1.35 var(--serif);margin:18px 0 18px;color:var(--ink)}
+.hero .lead{color:var(--ink-2);max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 16px;font-size:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;font-weight:700;font-size:20px;text-decoration:none;border:1.5px solid var(--ink);background:none;color:var(--ink)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:var(--red-d)}
+.btn.ice{background:var(--ice);border-color:var(--ice);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn.sm{padding:8px 18px}
+
+/* ---------- figure placeholders (⑭) ---------- */
+.ph{position:relative;border-radius:var(--r);overflow:hidden;background:var(--c,#d9c9b0);aspect-ratio:var(--ar,16/10);box-shadow:var(--shadow)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.ph.loaded img{opacity:1}
+.ph .ph-label{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;color:#fff;
+  background:repeating-linear-gradient(135deg,rgba(255,255,255,.08) 0 14px,transparent 14px 28px),linear-gradient(160deg,transparent 30%,rgba(0,0,0,.38))}
+.ph .ph-label b{font:700 20px var(--sans);letter-spacing:.08em;background:rgba(0,0,0,.35);align-self:flex-start;padding:2px 12px;border-radius:6px;margin-bottom:8px}
+.ph .ph-label span{font-size:20px;line-height:1.5;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.ph.loaded .ph-label{display:none}
+figcaption{font-size:20px;color:var(--ink-3);margin-top:10px;line-height:1.5}
+.hero-art{position:relative}
+.hero-badge{position:absolute;left:-26px;bottom:-26px;width:150px;height:150px;border-radius:50%;background:var(--ice);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:var(--shadow);font:900 22px/1.2 var(--serif)}
+.hero-badge big{display:block;font-size:52px;line-height:1}
+
+/* ---------- sections ---------- */
+section.station{padding:84px 0;border-top:1px solid var(--line)}
+section.station.tint{background:var(--paper-2)}
+section.station.frost{background:var(--frost)}
+.kicker{font:700 20px var(--sans);letter-spacing:.12em;color:var(--red);margin-bottom:10px}
+.kicker.ice{color:var(--ice)}
+h2.t{font-size:clamp(34px,4vw,52px);font-weight:900;margin-bottom:16px}
+.intro{color:var(--ink-2);max-width:40em;margin-bottom:36px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.card h3{font-size:26px;margin-bottom:10px}
+.card p:last-child{margin-bottom:0}
+.num{font:900 64px/1 var(--serif);color:var(--red);margin-bottom:6px}
+.muted{color:var(--ink-3)}
+.note{font-size:20px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:14px;margin-top:18px}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:10px 0 10px 36px;position:relative;border-bottom:1px solid var(--line)}
+ul.clean li:last-child{border-bottom:0}
+ul.clean li::before{content:"";position:absolute;left:4px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--red)}
+ul.clean.ok li::before{background:var(--ok)}
+ul.clean.ice li::before{background:var(--ice)}
+ul.clean.x li::before{content:"✕";background:none;color:var(--red);font-weight:900;top:9px;left:2px;width:auto;height:auto}
+ul.clean.v li::before{content:"✓";background:none;color:var(--ok);font-weight:900;top:9px;left:2px;width:auto;height:auto}
+
+/* ---------- iron law (⑪ text rise) ---------- */
+.law{background:var(--ink);color:var(--paper);border-radius:22px;padding:56px clamp(28px,5vw,72px);position:relative;overflow:hidden}
+.law::after{content:"鐵律";position:absolute;right:-10px;bottom:-40px;font:900 220px/1 var(--serif);color:rgba(255,255,255,.05)}
+.law .kicker{color:#ff8a9c}
+.law p.rise{font:900 clamp(28px,3.4vw,44px)/1.45 var(--serif);margin:0}
+.rise .ln{display:block;overflow:hidden}
+.rise .ln>span{display:inline-block;transform:translateY(105%);opacity:0;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s}
+.rise.in .ln>span{transform:none;opacity:1}
+.law .ln:nth-child(2)>span{transition-delay:.15s}.law .ln:nth-child(3)>span{transition-delay:.3s}.law .ln:nth-child(4)>span{transition-delay:.45s}
+.law .hl{color:#ffcf6b}
+.law-foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:30px}
+.law-foot .btn{border-color:var(--paper);color:var(--paper)}
+
+/* ---------- stats (③) ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-top:40px}
+.stat{padding:26px 22px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .n{font:900 clamp(46px,5vw,68px)/1 var(--serif);color:var(--red)}
+.stat .l{font-size:20px;color:var(--ink-2);margin-top:8px}
+
+/* ---------- cooling calculator (⑨ odometer) ---------- */
+.calc{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:center}
+.ring{position:relative;width:min(400px,100%);aspect-ratio:1}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .center{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .center small{display:block;font-size:20px;color:var(--ink-2)}
+.odo{display:inline-flex;font:900 76px/1 var(--serif);color:var(--ice-d);height:1em;overflow:hidden}
+.odo .d{display:inline-block;height:1em;overflow:hidden}
+.odo .d span{display:block;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.odo .d span i{display:block;font-style:normal;height:1em}
+.calc-form label{display:block;font-weight:700;margin-bottom:8px}
+.calc-form input[type=date]{font:inherit;font-size:22px;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:100%;max-width:320px}
+.status{margin-top:22px;border-radius:var(--r);padding:22px 24px;font-size:21px}
+.status.cool{background:var(--ice-soft);border:1.5px solid var(--ice)}
+.status.free{background:var(--ok-soft);border:1.5px solid var(--ok)}
+.status h3{font-size:26px;margin-bottom:6px}
+.status .when{font-weight:700}
+
+/* ---------- sorter game ---------- */
+.sorter{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.sort-item{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.sort-item .q{font-weight:500}
+.sort-item .ans{display:flex;gap:10px}
+.sort-item .ans button{flex:1;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);padding:8px;font-size:20px;font-weight:700}
+.sort-item .fb{display:none;font-size:20px;line-height:1.6}
+.sort-item.done .fb{display:block}
+.sort-item.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok-soft) 60%,var(--card))}
+.sort-item.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red-soft) 60%,var(--card))}
+.sort-item.done .ans button{pointer-events:none;opacity:.55}
+.sort-item.done .ans button.pick{opacity:1;border-color:currentColor}
+.score{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:24px;font-size:21px}
+.score b{font:900 40px var(--serif);color:var(--red)}
+.badge{display:none;background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:999px;font-weight:700}
+.badge.show{display:inline-block;animation:pop .5s}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+
+/* ---------- marquee (⑩) ---------- */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;margin-top:34px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{font:700 24px var(--serif);white-space:nowrap;color:var(--ink-2)}
+.marquee span::before{content:"◆";color:var(--ok);margin-right:14px;font-size:20px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- identity switch (⑥) ---------- */
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:6px;margin-bottom:28px}
+.seg button{border:0;background:none;border-radius:999px;padding:10px 20px;font-size:20px;font-weight:700;color:var(--ink-2)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.id-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
+.id-hero{border-radius:var(--r);padding:32px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:340px;transition:background .4s}
+.id-hero .tag{font-size:20px;font-weight:700;letter-spacing:.1em;opacity:.9}
+.id-hero h3{font-size:clamp(32px,3.4vw,44px);font-weight:900;margin:10px 0}
+.id-hero .verdict{font:700 24px/1.5 var(--serif)}
+.id-rows{display:grid;gap:14px}
+.id-row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.id-row dt{font-size:20px;font-weight:700;color:var(--ink-3)}
+.id-row dd{margin:4px 0 0;font-size:21px}
+.swap{transition:opacity .25s, transform .25s}
+.swap.fade{opacity:0;transform:translateY(8px)}
+
+/* ---------- pathway with hotspots (④) ---------- */
+.path{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px 32px 32px;box-shadow:var(--shadow)}
+.path-line{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.path-line::before{content:"";position:absolute;left:5%;right:5%;top:38px;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--ice) 0 78%,var(--red) 78%)}
+.stop{position:relative;text-align:center;padding:0 8px}
+.dot{position:relative;width:80px;height:80px;margin:0 auto 14px;border-radius:50%;border:0;background:var(--ice);color:#fff;font:900 24px var(--serif);box-shadow:0 0 0 8px var(--card)}
+.dot::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:3px solid var(--ice);animation:pulse 2s infinite;opacity:.6}
+.stop.end .dot{background:var(--red)}.stop.end .dot::after{border-color:var(--red)}
+@keyframes pulse{0%{transform:scale(.9);opacity:.7}100%{transform:scale(1.35);opacity:0}}
+.stop h4{font-size:22px}
+.stop p{font-size:20px;color:var(--ink-3);margin:4px 0 0;line-height:1.5}
+.dot[aria-expanded=true]{background:var(--ink)}
+.laser{margin-top:30px;border-radius:16px;background:var(--ink);color:var(--paper);padding:28px 30px;position:relative;display:none}
+.laser.show{display:block;animation:pop .35s}
+.laser h4{font-size:26px;margin-bottom:10px;color:#ffcf6b}
+.laser ul{margin:0;padding-left:1.2em}
+.funnel{display:flex;align-items:flex-end;gap:14px;margin-top:26px;flex-wrap:wrap}
+.funnel div{background:var(--ice-soft);border:1.5px solid var(--ice);border-radius:12px;padding:12px 18px;text-align:center}
+.funnel b{display:block;font:900 38px/1 var(--serif);color:var(--ice-d)}
+
+/* ---------- dialogue sim ---------- */
+.chat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.msg{max-width:80%;padding:14px 18px;border-radius:18px;margin-bottom:12px;font-size:21px;line-height:1.6}
+.msg.them{background:var(--paper-2);border-bottom-left-radius:4px}
+.msg.me{background:var(--ice);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.msg.me.bad{background:var(--red)}
+.msg .who{display:block;font-size:20px;font-weight:700;opacity:.75}
+.choices{display:grid;gap:10px;margin-top:16px}
+.choices button{text-align:left;border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 18px;font-size:21px}
+.choices button:hover{border-color:var(--ink)}
+.verdict-box{border-radius:14px;padding:18px 20px;margin-top:14px;font-size:21px}
+.verdict-box.good{background:var(--ok-soft);border:1.5px solid var(--ok)}
+.verdict-box.bad{background:var(--red-soft);border:1.5px solid var(--red)}
+
+/* ---------- templates (copy) ---------- */
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filter button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;font-size:20px;font-weight:700}
+.filter button[aria-pressed=true]{background:var(--ice);border-color:var(--ice);color:#fff}
+.tpls{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tpl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.tpl header{display:flex;gap:14px;align-items:flex-start;padding:20px 22px 12px}
+.tpl .code{flex:none;width:52px;height:52px;border-radius:12px;background:var(--red);color:#fff;display:grid;place-items:center;font:900 22px var(--serif)}
+.tpl h3{font-size:23px}
+.tpl .scene{font-size:20px;color:var(--ink-3);line-height:1.5}
+.tpl .who{display:flex;flex-wrap:wrap;gap:6px;padding:0 22px 12px}
+.tpl .who span{font-size:20px;border-radius:6px;padding:0 10px;background:var(--ice-soft);color:var(--ice-d)}
+.tpl .who span.cool{background:var(--ice-soft);color:var(--ice-d)}
+.tpl .who span.new{background:var(--ok-soft);color:var(--ok)}
+.tpl .who span.member{background:var(--warn-soft);color:var(--warn)}
+.tpl .who span.assoc{background:var(--red-soft);color:var(--red-d)}
+.tpl pre{margin:0 22px;padding:18px 20px;background:var(--paper);border-radius:10px;white-space:pre-wrap;font:400 20px/1.7 var(--sans);flex:1;border:1px dashed var(--line)}
+.tpl pre mark{background:var(--warn-soft);color:var(--warn);border-radius:4px;padding:0 3px}
+.tpl footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 22px 20px}
+.tpl .tip{font-size:20px;color:var(--ink-3);line-height:1.5}
+.copy{flex:none;border:0;background:var(--ink);color:var(--paper);border-radius:999px;padding:8px 20px;font-size:20px;font-weight:700}
+.copy.ok{background:var(--ok)}
+.tpl.hide{display:none}
+
+/* ---------- accordions / faq ---------- */
+details.acc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px}
+details.acc summary{list-style:none;padding:20px 24px;font:700 23px var(--serif);display:flex;justify-content:space-between;gap:16px;cursor:pointer}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::after{content:"＋";color:var(--red)}
+details.acc[open] summary::after{content:"－"}
+details.acc .body{padding:0 24px 22px;color:var(--ink-2)}
+.diag{background:var(--warn-soft);border-radius:10px;padding:12px 16px;margin-bottom:12px;color:var(--ink)}
+
+/* ---------- phone (good/bad news) ---------- */
+.phone-wrap{display:grid;grid-template-columns:360px 1fr;gap:40px;align-items:center}
+.phone{width:340px;height:620px;border-radius:46px;background:#14110e;padding:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);margin:0 auto}
+.screen{height:100%;border-radius:34px;background:linear-gradient(180deg,#2a2621,#1b1814);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;position:relative;overflow:hidden}
+.avatar{width:130px;height:130px;border-radius:50%;background:#c8b9a3;display:grid;place-items:center;font:900 46px var(--serif);color:#3b342b;position:relative;transition:all .4s}
+.shield{position:absolute;inset:-22px;border-radius:50%;border:5px solid #ff4d6a;background:rgba(255,77,106,.16);transform:scale(.4);opacity:0;transition:all .45s cubic-bezier(.2,1.4,.4,1)}
+.screen.bad .shield{transform:scale(1);opacity:1}
+.screen.good .avatar{background:#ffcf6b;box-shadow:0 0 40px rgba(255,207,107,.6)}
+.hr{font:700 22px var(--sans)}
+.hr b{font:900 40px var(--serif)}
+.os{background:rgba(255,255,255,.1);border-radius:16px;padding:14px 16px;font-size:20px;line-height:1.55;min-height:96px}
+.callname{font-size:20px;opacity:.8}
+.script-list{display:grid;gap:12px}
+.script-list button{text-align:left;border-radius:12px;padding:14px 18px;font-size:21px;border:1.5px solid var(--line);background:var(--card)}
+.script-list button.bad{border-left:6px solid var(--red)}
+.script-list button.good{border-left:6px solid var(--ok)}
+.script-list button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+
+/* ---------- stepper ---------- */
+.stepper{display:grid;grid-template-columns:300px 1fr;gap:30px}
+.steps{display:grid;gap:10px;align-content:start}
+.steps button{display:flex;gap:14px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;font-size:21px;font-weight:700}
+.steps button i{font:900 26px var(--serif);font-style:normal;color:var(--red);width:34px}
+.steps button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.steps button[aria-selected=true] i{color:#ffcf6b}
+.step-body .card{min-height:100%}
+.say{background:var(--paper);border-left:5px solid var(--red);border-radius:0 12px 12px 0;padding:16px 20px;font:500 22px/1.7 var(--serif);margin:14px 0}
+
+/* ---------- forms ---------- */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:20px}
+.form input,.form select,.form textarea{font:inherit;font-size:20px;font-weight:400;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.form .full{grid-column:1/-1}
+.form label{min-width:0}.form input,.form select{width:100%;min-width:0}
+.out{margin-top:22px;background:var(--ink);color:var(--paper);border-radius:var(--r);padding:24px 26px;white-space:pre-wrap;font:400 21px/1.75 var(--sans)}
+.out-bar{display:flex;justify-content:flex-end;margin-top:12px}
+
+/* ---------- flip cards ---------- */
+.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.flip{perspective:1200px;min-height:300px;border:0;background:none;padding:0;text-align:left}
+.flip .inner{position:relative;width:100%;height:100%;min-height:300px;transition:transform .6s;transform-style:preserve-3d}
+.flip[aria-pressed=true] .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+.flip .back{transform:rotateY(180deg);background:var(--ink);color:var(--paper);overflow:auto}
+.flip .face .n{font:900 40px/1 var(--serif);color:var(--red)}
+.flip .face h4{font-size:24px}
+.flip .face p{font-size:20px;line-height:1.6;margin:0}
+.flip .hint{margin-top:auto;font-size:20px;color:var(--ink-3)}
+.flip .back .hint{color:#ffcf6b}
+
+/* ---------- table ---------- */
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--r);overflow:hidden;font-size:20px}
+.tbl th,.tbl td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{background:var(--ink);color:var(--paper);font-family:var(--serif)}
+.tbl-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid var(--line)}
+
+/* ---------- kanban ---------- */
+.kanban{display:grid;grid-template-columns:repeat(7,minmax(230px,1fr));gap:14px;overflow-x:auto;padding-bottom:12px}
+.col{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.col h4{font-size:22px;margin-bottom:4px}
+.col .wk{font:900 20px var(--sans);color:var(--red);letter-spacing:.06em}
+.col label{display:flex;gap:10px;align-items:flex-start;font-size:20px;line-height:1.5;padding:8px 0;border-top:1px dashed var(--line)}
+.col input{width:22px;height:22px;margin-top:4px;flex:none;accent-color:var(--ok)}
+.progress{height:14px;border-radius:999px;background:var(--paper-2);overflow:hidden;margin:10px 0 22px;border:1px solid var(--line)}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ice),var(--ok));transition:width .5s}
+.roster-row{display:grid;grid-template-columns:1.2fr 1fr 1.2fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.roster-row select,.roster-row input{font:inherit;font-size:20px;padding:8px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.roster-row button{border:0;background:none;color:var(--red);font-size:20px}
+
+/* ---------- 48h window ---------- */
+.window{display:grid;grid-template-columns:repeat(4,1fr);border-radius:14px;overflow:hidden;border:1.5px solid var(--ink);margin-top:20px}
+.window div{padding:16px;font-size:20px;line-height:1.5;border-right:1px solid var(--line)}
+.window div:last-child{border-right:0}
+.window .hot{background:var(--ok-soft)}
+.window .edge{background:var(--warn-soft)}
+.window .cold{background:var(--ice-soft)}
+.window b{display:block;font:900 22px var(--serif)}
+
+/* ---------- anchor script highlight ---------- */
+.anchor{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px}
+.qs{display:grid;gap:10px;align-content:start}
+.qs button{text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:12px 16px;font-size:21px;font-weight:700}
+.qs button[aria-pressed=true]{background:var(--ice);color:#fff;border-color:var(--ice)}
+.script-lines p{padding:12px 16px;border-radius:10px;margin:0 0 8px;font:500 22px/1.65 var(--serif);transition:background .3s,opacity .3s}
+.script-lines.focus p{opacity:.35}
+.script-lines.focus p.lit{opacity:1;background:var(--ice-soft)}
+
+/* ---------- sliders ---------- */
+.sliders{display:grid;gap:16px}
+.sl{display:grid;grid-template-columns:150px 1fr 70px;gap:14px;align-items:center;font-size:21px}
+.sl input{width:100%;accent-color:var(--red);height:28px}
+.sl output{font:900 26px var(--serif);text-align:right}
+.audit{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.light{display:flex;align-items:center;gap:18px;border-radius:16px;padding:20px 22px;margin-top:16px;border:1.5px solid var(--line)}
+.light i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--line)}
+.light.red i{background:#d33a4e;box-shadow:0 0 20px #d33a4e}.light.yellow i{background:#e2a92a;box-shadow:0 0 20px #e2a92a}.light.green i{background:#2f9a64;box-shadow:0 0 20px #2f9a64}
+.total{font:900 30px var(--serif)}
+.total.bad{color:var(--red)}
+
+/* ---------- toggles ---------- */
+.abr{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:stretch}
+.abr .box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:20px}
+.abr .box small{display:block;font-size:20px;font-weight:700;color:var(--ink-3)}
+.abr .box p{font:700 22px/1.5 var(--serif);margin:6px 0 0}
+.abr .arrow{display:grid;place-items:center;font-size:28px;color:var(--red)}
+.abr.flipped .box{border-color:var(--ok);background:color-mix(in srgb,var(--ok-soft) 50%,var(--card))}
+.eyes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.eyes button{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:18px;text-align:left;font-size:21px}
+.eyes button b{display:block;font:900 24px var(--serif)}
+.eyes button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+
+/* ---------- media ---------- */
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);text-decoration:none;color:var(--ink)}
+.mcard .thumb{position:relative;aspect-ratio:16/9;background:#222;border:0;padding:0;display:block;width:100%}
+.mcard .thumb img{width:100%;height:100%;object-fit:cover}
+.mcard .thumb::after{content:"▶";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:rgba(179,18,46,.92);color:#fff;display:grid;place-items:center;font-size:28px;padding-left:6px}
+.mcard iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.mcard .meta{padding:18px 20px 22px}
+.mcard .meta small{font-size:20px;color:var(--red);font-weight:700}
+.mcard .meta h4{font-size:23px;margin:4px 0 6px}
+.mcard .meta p{font-size:20px;color:var(--ink-3);margin:0;line-height:1.55}
+
+/* ---------- footer ---------- */
+footer.site{background:#15120e;color:#ece4d6;padding:72px 0 40px;margin-top:0}
+footer.site h3{font-size:30px;margin-bottom:8px;color:#fff}
+footer.site .links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0 40px}
+footer.site .links a{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid #3b342b;border-radius:14px;color:#ece4d6;text-decoration:none;font-size:20px}
+footer.site .links a b{font:700 22px var(--serif);color:#fff}
+footer.site .links a:hover{border-color:#ff8a9c;background:#1f1a15}
+footer.site .credit{border-top:1px solid #3b342b;padding-top:26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:20px;color:#b9ae9c}
+footer.site .credit strong{color:#fff}
+
+/* ---------- presentation mode (⑤) ---------- */
+.pres-nav{position:fixed;right:22px;bottom:22px;z-index:90;display:none;gap:8px;align-items:center;background:var(--ink);color:var(--paper);border-radius:999px;padding:8px 10px 8px 20px;box-shadow:var(--shadow);font-size:20px}
+body.presenting .pres-nav{display:flex}
+.pres-nav button{border:0;background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:20px;font-weight:700}
+body.presenting section.station{min-height:calc(100vh - 77px)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,40px);opacity:0;background:var(--ok);color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;z-index:130;transition:all .3s;font-size:20px}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+@media (max-width:980px){
+  .hero .wrap,.split,.grid2,.calc,.id-panel,.phone-wrap,.stepper,.anchor,.audit{grid-template-columns:1fr}
+  .grid3,.media,footer.site .links{grid-template-columns:1fr 1fr}
+  .tpls,.sorter{grid-template-columns:1fr}
+  .path-line{grid-template-columns:1fr;gap:22px}
+  .path-line::before{left:39px;right:auto;top:20px;bottom:20px;width:6px;height:auto;background:linear-gradient(180deg,var(--ice) 0 78%,var(--red) 78%)}
+  .stop{display:grid;grid-template-columns:80px 1fr;gap:18px;text-align:left;align-items:center}
+  .dot{margin:0}
+  .abr{grid-template-columns:1fr}.abr .arrow{transform:rotate(90deg)}
+  .eyes{grid-template-columns:1fr}
+  .hero-badge{left:12px;bottom:-30px;width:130px;height:130px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .brand span{display:none}
+  .grid3,.media,footer.site .links,.stats,.form,.window{grid-template-columns:1fr}
+  .stat{border-right:0;border-bottom:1px solid var(--line)}
+  .sl{grid-template-columns:1fr 64px}.sl span{grid-column:1/-1}
+  .roster-row{grid-template-columns:1fr 1fr}
+  .phone{width:100%;max-width:330px}
+  .ring{margin:0 auto}
+  section.station{padding:60px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rise .ln>span{transform:none;opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<div class="curtain" aria-hidden="true"><span id="curtainText">冷卻期 SOP</span></div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#sop" data-go="sop"><b>B</b><span>BNI 標準話術</span></a>
+    <nav class="tabs" role="tablist" aria-label="教材分頁">
+      <button class="tab" role="tab" data-view="sop" aria-selected="true">冷卻期 SOP</button>
+      <button class="tab" role="tab" data-view="invite" aria-selected="false">邀約技巧</button>
+      <button class="tab" role="tab" data-view="follow" aria-selected="false">來賓回訪</button>
+      <button class="tab" role="tab" data-view="assume" aria-selected="false">你的假設前提對了嗎？</button>
+      <button class="tab" role="tab" data-view="media" aria-selected="false">影音資源</button>
+    </nav>
+    <button class="present-btn" id="presentBtn" aria-pressed="false" title="簡報模式：用方向鍵一站一站切換">簡報模式</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- =========================================================
+     VIEW 1 — 冷卻期 SOP
+========================================================== -->
+<div class="view on" id="view-sop" data-title="冷卻期 SOP">
+
+<section class="hero station" style="border-top:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">BNI 大台南 · 夥伴標準話術手冊</div>
+      <h1>冷卻期<br><em>標準話術</em> SOP</h1>
+      <p class="sub">不落人口實，也不停下生意。</p>
+      <p class="lead">離會未滿半年，有人約你談 BNI 怎麼回？想繼續找夥伴、組團隊又該怎麼做？這一頁幫你看懂規範、判斷身分，附上可以直接複製到 LINE 的回覆範本，以及協會過渡方案。</p>
+      <div class="chips"><span class="chip">一條鐵律</span><span class="chip">三種身分</span><span class="chip" id="tplCountChip">LINE 範本</span><span class="chip">協會過渡方案</span></div>
+      <div class="btns">
+        <a class="btn primary" href="#calc">算我的冷卻期 →</a>
+        <a class="btn" href="#tpl">直接看訊息範本</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <figure style="margin:0"><div class="ph" data-img="IMG-001" style="--ar:4/3;--c:#7b6650"></div></figure>
+      <div class="hero-badge"><div><big>6</big>個月冷卻期</div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="n"><span data-count="200">0</span>+</div><div class="l">全台 BNI 分會</div></div>
+      <div class="stat"><div class="n"><span data-count="9000" data-sep="1">0</span>+</div><div class="l">全台 BNI 會員，每個月都有人加入與離開</div></div>
+      <div class="stat"><div class="n"><span data-count="6">0</span> 個月</div><div class="l">離會冷卻期，期滿後加入哪個分會是你的自由</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="law">
+  <div class="wrap">
+    <div class="law">
+      <div class="kicker">第一條鐵律 · 離會未滿半年，任何時刻都這樣說</div>
+      <p class="rise" id="lawText">
+        <span class="ln"><span>「根據台灣 BNI 的規範，</span></span>
+        <span class="ln"><span>離會<span class="hl">半年內</span>不參加任何 BNI 活動，</span></span>
+        <span class="ln"><span>包含籌備會、當來賓或當代理人。」</span></span>
+      </p>
+      <div class="law-foot">
+        <button class="btn sm" data-copy-text="根據台灣 BNI 的規範，離會半年內不參加任何 BNI 活動，包含籌備會、當來賓或當代理人。">複製這句話</button>
+        <span style="font-size:20px;color:#cfc5b4">口頭說明、LINE 文字一律這樣回答，不需要多做解釋。</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station tint" id="why">
+  <div class="wrap">
+    <div class="kicker">01 ／ 規範是什麼</div>
+    <h2 class="t">冷卻期：離會後，先冷靜半年</h2>
+    <p class="intro">台灣 BNI 國家董事已與各區域執行董事明確溝通：任何分會的任何會員，只要離開 BNI，一律有半年的冷卻期。</p>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h3>為什麼要冷卻</h3><ul class="clean"><li>避免台灣不同區域之間互相挖角</li><li>維護區域之間的和諧與團結</li><li>不希望有夥伴因為被煽動、被挖走而離開</li></ul></div>
+      <div class="card"><div class="num">02</div><h3>半年內不做的事</h3><ul class="clean x"><li>到任何 BNI 分會當來賓</li><li>擔任代理人出席例會</li><li>加入或掛名任何籌備會、分會</li><li>參加任何 BNI 活動</li></ul></div>
+      <div class="card"><div class="num">03</div><h3>半年之後</h3><ul class="clean v"><li>遵守規範滿半年，就是自由之身</li><li>想加入哪個分會、哪個籌備會，都是自己的選擇</li><li>光明正大回到 BNI 的行列</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="free">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">02 ／ 現實考量</div>
+      <h2 class="t">規範管的是「身分」，<br>不是你的生意</h2>
+      <p>BNI 是商務引薦機構。你透過 BNI 認識了 100 位老闆，離會後可不可以聯絡他們？<b>當然可以。</b>那些老闆不是誰的資產，也不是公司的員工，怎麼往來、怎麼做生意是大家的自由。</p>
+      <p>人脈是共有共享的：他是你的分會夥伴，也可能是另一個人的高中同學、隔壁老王的兒子、當兵的同袍。BNI 的遊戲規則只是區分：<b>隸屬一個分會，就有資格每週跟會員開會</b>，鏈結人脈、經營信任與專業交流。</p>
+      <div class="grid2" style="margin-top:24px;gap:16px">
+        <div class="card" style="padding:22px"><h3 style="font-size:22px">扶輪社的例子</h3><p style="font-size:20px">在社時說「我是東陽扶輪社社友」；離開後只能說「我<b>曾經</b>是扶輪社社友」。BNI 也一樣。</p></div>
+        <div class="card" style="padding:22px"><h3 style="font-size:22px">競業條款的例子</h3><p style="font-size:20px">從蘋果離職，半年內不能去競爭對手；但對方歡迎你半年後過去，完全合理。</p></div>
+      </div>
+    </div>
+    <figure style="margin:0"><div class="ph" data-img="IMG-004" style="--ar:4/5;--c:#8a6f55"></div><figcaption>離會後照常和老朋友談生意，唯一的差別是不再有 BNI 會員資格。</figcaption></figure>
+  </div>
+  <div class="wrap">
+    <p style="margin-top:44px;font:700 24px var(--serif)">非 BNI 的場合，誰也無權干涉 —</p>
+    <div class="marquee" aria-label="合規交流場合舉例">
+      <div class="track">
+        <span>扶輪社</span><span>獅子會</span><span>中華新媒體影音發展協會</span><span>網紅協會</span><span>時尚設計相關協會</span><span>中華身心平衡推廣協會</span><span>國際商務交流協會</span><span>講座與課程</span><span>一對一咖啡會議</span><span>產業聚會</span>
+        <span aria-hidden="true">扶輪社</span><span aria-hidden="true">獅子會</span><span aria-hidden="true">中華新媒體影音發展協會</span><span aria-hidden="true">網紅協會</span><span aria-hidden="true">時尚設計相關協會</span><span aria-hidden="true">中華身心平衡推廣協會</span><span aria-hidden="true">國際商務交流協會</span><span aria-hidden="true">講座與課程</span><span aria-hidden="true">一對一咖啡會議</span><span aria-hidden="true">產業聚會</span>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:18px">離會會員可以約別人參加講座；在籍的 BNI 會員也可以邀請離會會員參加非 BNI 的活動。</p>
+    <div style="margin-top:28px"><figure style="margin:0"><div class="ph" data-img="IMG-005" style="--ar:21/9;--c:#7a6247"></div><figcaption>在外部聚會、課程或講座遇到，完全合情合理。</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="station frost" id="calc">
+  <div class="wrap">
+    <div class="kicker ice">03 ／ 冷卻期計算器</div>
+    <h2 class="t">輸入離會日期，看看還要冷卻幾天</h2>
+    <p class="intro">冰環會隨著時間慢慢融化；冷卻期滿，就是「解開封印」的那一天。</p>
+    <div class="calc">
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><linearGradient id="frostG" x1="0" x2="1"><stop offset="0" stop-color="#9fd0e6"/><stop offset="1" stop-color="#2c6e8f"/></linearGradient></defs>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)" stroke-width="16"/>
+          <circle id="ringArc" cx="100" cy="100" r="86" fill="none" stroke="url(#frostG)" stroke-width="16" stroke-linecap="round" stroke-dasharray="540.35" stroke-dashoffset="0" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1),stroke .4s"/>
+        </svg>
+        <div class="center"><div><small id="ringTop">冷卻期還剩</small><div class="odo" id="odo" aria-live="polite"></div><small id="ringBot">天</small></div></div>
+      </div>
+      <div class="calc-form">
+        <label for="leaveDate">我的離會生效日</label>
+        <input type="date" id="leaveDate">
+        <p class="muted" style="font-size:20px;margin-top:10px">以離會生效日起算 6 個月。確切日期以所屬區域執行董事確認為準。</p>
+        <div class="status cool" id="calcStatus" aria-live="polite"></div>
+        <div style="margin-top:22px"><figure style="margin:0"><div class="ph" data-img="IMG-002" style="--ar:16/9;--c:#4f7c92"></div><figcaption>冷卻期像一層薄霜，時間到了自然融化。</figcaption></figure></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="sort">
+  <div class="wrap">
+    <div class="kicker">04 ／ 小測驗</div>
+    <h2 class="t">冷卻期內，這件事可以做嗎？</h2>
+    <div class="split" style="margin-bottom:30px"><p class="intro" style="margin:0">假設你離會才 2 個月。每一題選「可以」或「不行」，看看你是不是已經抓到界線。</p><figure style="margin:0"><div class="ph" data-img="IMG-003" style="--ar:16/9;--c:#5d6b70"></div></figure></div>
+    <div class="score"><span>答對 <b id="sortScore">0</b> / <span id="sortTotal">0</span></span><span class="badge" id="sortBadge">徽章：界線清楚的光明正大者</span><button class="btn sm" id="sortReset">重新作答</button></div>
+    <div class="sorter" id="sorter"></div>
+  </div>
+</section>
+
+<section class="station tint" id="identity">
+  <div class="wrap">
+    <div class="kicker">05 ／ 身分判斷器</div>
+    <h2 class="t">先問自己：我是哪一種身分？</h2>
+    <p class="intro">我們所規範的，全都是針對「離會未滿半年」的人。點選身分，看看你能說什麼、做什麼。</p>
+    <div class="seg" role="group" aria-label="選擇身分">
+      <button data-id="cool" aria-pressed="true">離會未滿半年</button>
+      <button data-id="free" aria-pressed="false">離會超過半年</button>
+      <button data-id="new" aria-pressed="false">完全新人（從未加入）</button>
+    </div>
+    <div class="id-panel swap" id="idPanel"></div>
+  </div>
+</section>
+
+<section class="station" id="assoc">
+  <div class="wrap">
+    <div class="kicker">06 ／ 解決方案</div>
+    <h2 class="t">協會過渡方案：<br>半年冷卻期 ＝ 半年組隊期</h2>
+    <div class="split" style="margin-bottom:40px">
+      <div>
+        <p>核心領導人討論出的方案很簡單：成立一個<b>協會</b>（例如新媒體影音發展協會、身心平衡推廣協會、國際商務交流協會，名稱都可以）。協會本來就不是 BNI 的組織，可以正常聯誼、拓展人脈與商務交流，就像辦一場講座一樣合規合理。</p>
+        <p>協會內部照樣能組團隊、運作產業服務鏈與協力團隊（Power Team，PT 團隊）。組建一個團隊大約需要半年——剛好和冷卻期重疊。</p>
+        <div class="funnel" aria-label="協會人才漏斗">
+          <div><b data-count="30">0</b>人</div><div><b data-count="100">0</b>人</div><div><b data-count="300">0</b>人</div><div><b data-count="500">0</b>人</div>
+        </div>
+        <p class="muted" style="margin-top:12px">協會像一個人才漏斗：人越多，每個人越容易以自己為核心，找到想組隊的對象。</p>
+      </div>
+      <figure style="margin:0"><div class="ph" data-img="IMG-006" style="--ar:4/3;--c:#3f6a80"></div><figcaption>協會＝人才漏斗，進來的人依需求分類、分組。</figcaption></figure>
+    </div>
+
+    <div class="path">
+      <p style="font:700 22px var(--serif);margin-bottom:26px">點一下每一站發光的圓點，看這一步要做什麼 ↓</p>
+      <div class="path-line" id="pathLine">
+        <div class="stop"><button class="dot" data-stop="0" aria-expanded="false">1</button><div><h4>離會，加入協會</h4><p>第 0 個月</p></div></div>
+        <div class="stop"><button class="dot" data-stop="1" aria-expanded="false">2</button><div><h4>進代號分會</h4><p>第一、第二、第三分會</p></div></div>
+        <div class="stop"><button class="dot" data-stop="2" aria-expanded="false">3</button><div><h4>一對一找隊員</h4><p>第 1–5 個月</p></div></div>
+        <div class="stop"><button class="dot" data-stop="3" aria-expanded="false">4</button><div><h4>隊員掛籌備會</h4><p>新人／滿半年者</p></div></div>
+        <div class="stop end"><button class="dot" data-stop="4" aria-expanded="false">5</button><div><h4>期滿，正式歸隊</h4><p>第 6 個月起</p></div></div>
+      </div>
+      <div class="laser" id="laser" aria-live="polite"></div>
+    </div>
+
+    <div class="grid2" style="margin-top:40px"><figure style="margin:0"><div class="ph" data-img="IMG-007" style="--ar:16/9;--c:#6b7f88"></div><figcaption>平時：不定時、不定點的一對一咖啡會議。</figcaption></figure><figure style="margin:0"><div class="ph" data-img="IMG-008" style="--ar:16/9;--c:#58708a"></div><figcaption>正式例會：每週固定一個早晨，線上進行。</figcaption></figure></div>
+    <div class="grid2" style="margin-top:28px">
+      <div class="card">
+        <h3>協會運作的遊戲規則</h3>
+        <ul class="clean ice">
+          <li>平時不定時、不定點，線上咖啡會議或實體見面都沒有問題</li>
+          <li>正式例會固定在每週某個早晨，線上進行</li>
+          <li>協會獨立出去的每一個 BNI 正式分會，都是<b>線上分會</b></li>
+          <li>開會時間固定在<b>週二、週三、週四或週五</b>其中一個早上</li>
+        </ul>
+      </div>
+      <div class="card" style="border-color:var(--red)">
+        <h3 style="color:var(--red)">創始人的紅線</h3>
+        <p>離會未滿半年的創始人，<b>個人名字絕對不能掛進任何與 BNI 相關的正式組織</b>——不掛籌備會、不出席籌備會與例會、不當代理人。</p>
+        <p class="muted" style="font-size:20px">協會裡用代號（第一、第二、第三分會）運作，對外溝通時拿掉「BNI」字眼，用標準邀請話術：「我目前在組一個團隊，覺得彼此很有合作空間，想邀請你一起來。」</p>
+      </div>
+    </div>
+    <div class="split" style="margin-top:44px"><figure style="margin:0"><div class="ph" data-img="IMG-009" style="--ar:16/9;--c:#8a6a3c"></div></figure><div><div class="kicker">第 6 個月起</div><h3 style="font-size:32px;margin-bottom:12px">團隊獨立，掛回 BNI</h3><p>冷卻期滿，創始人度過了半年，團隊也從協會獨立成正式運作的線上商務分會。這時就能名正言順地說：「我是大台南南區【真功夫】分會的夥伴。」</p></div></div>
+  </div>
+</section>
+
+<section class="station tint" id="who">
+  <div class="wrap">
+    <div class="kicker">07 ／ 防範落人口實</div>
+    <h2 class="t">「那是誰約你去的？」</h2>
+    <div class="split">
+      <div>
+        <p class="intro" style="margin-bottom:20px">新人被問到所屬分會，自然會回答籌備會名稱。但如果接著被追問是誰邀請的，脫口說出一位剛離會的夥伴，就容易被質疑。來演練一次：</p>
+        <div style="margin-bottom:20px"><figure style="margin:0"><div class="ph" data-img="IMG-010" style="--ar:16/9;--c:#6a5a4a"></div></figure></div>
+        <div class="chat" id="whoChat"></div>
+      </div>
+      <div>
+        <figure style="margin:0"><div class="ph" data-img="IMG-011" style="--ar:4/5;--c:#6d5640"></div><figcaption>正式邀請與入會面談，由分會的董事顧問負責。</figcaption></figure>
+        <div class="card" style="margin-top:22px">
+          <h3>標準答法的前提</h3>
+          <ul class="clean"><li>只有<b>完全新人</b>或<b>離會超過半年</b>的人，才會被問到、也才這樣回答</li><li>籌備會的正式邀請與入會面談，實際由董事顧問完成——回答才是事實</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="tpl">
+  <div class="wrap">
+    <div class="kicker">08 ／ 訊息範本</div>
+    <h2 class="t">直接複製，貼到 LINE 就能用</h2>
+    <div class="split" style="margin-bottom:30px"><p class="intro" style="margin:0">【　】裡的內容請換成實際資料。先用下方的身分篩選，只看你用得到的範本。口頭說明時，照範本的重點說即可。</p><figure style="margin:0"><div class="ph" data-img="IMG-012" style="--ar:16/9;--c:#5f7a66"></div></figure></div>
+    <div class="filter" id="tplFilter" role="group" aria-label="依身分篩選範本">
+      <button data-f="all" aria-pressed="true">全部</button>
+      <button data-f="cool" aria-pressed="false">離會未滿半年</button>
+      <button data-f="new" aria-pressed="false">新人・離會滿半年</button>
+      <button data-f="member" aria-pressed="false">在籍會員</button>
+      <button data-f="assoc" aria-pressed="false">協會幹部</button>
+    </div>
+    <div class="tpls" id="tpls"></div>
+  </div>
+</section>
+
+<section class="station tint" id="faq">
+  <div class="wrap">
+    <div class="kicker">09 ／ 常見問答</div>
+    <h2 class="t">夥伴最常問的 8 個問題</h2>
+    <div id="faqList" style="max-width:920px"></div>
+    <div class="card" style="margin-top:34px;background:var(--ink);color:var(--paper);border-color:var(--ink)">
+      <h3 style="color:#ffcf6b">給 AI 小幫手用的回應邏輯</h3>
+      <p style="font-size:20px">要建置在系統或 AI 客服裡，複製下面這段規則貼進設定即可。</p>
+      <div class="out" id="botRules" style="background:#2a251f;margin-top:10px"></div>
+      <div class="out-bar"><button class="copy" data-copy-from="botRules" style="background:#ffcf6b;color:#1d1a16">複製回應邏輯</button></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- =========================================================
+     VIEW 2 — 邀約技巧
+========================================================== -->
+<div class="view" id="view-invite" data-title="邀約技巧">
+<section class="hero station" style="border-top:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">邀約技巧 · 全方位人才邀約心法</div>
+      <h1>每一通電話，<br>都是<em>好消息</em>。</h1>
+      <p class="sub">從「索取業績的人」變成「送出商機的人」。</p>
+      <p class="lead">對方一聽就想掛電話，往往不是話術不好，而是他聽到的是「壞消息」。這一頁陪你練習好消息話術、五步驟生活化邀約、專屬條件邀約產生器，以及主題簡報的六週排程。</p>
+      <div class="btns"><a class="btn primary" href="#judge">進入好壞消息審判庭 →</a><a class="btn" href="#steps5">看邀約五步驟</a></div>
+    </div>
+    <figure style="margin:0"><div class="ph" data-img="IMG-013" style="--ar:4/3;--c:#7d5b45"></div></figure>
+  </div>
+</section>
+
+<section class="station tint" id="judge">
+  <div class="wrap">
+    <div class="kicker">模組一 ／ 好壞消息審判庭</div>
+    <h2 class="t">同一通電話，兩種下場</h2>
+    <p class="intro">點選左邊的話術，看看電話那頭的陳總，心裡升起的是防護罩還是期待。</p>
+    <div class="phone-wrap">
+      <div class="phone"><div class="screen" id="screen">
+        <div class="callname">通話中 · 陳總</div>
+        <div class="avatar">陳<div class="shield"></div></div>
+        <div class="hr">心率 <b id="hr">72</b> bpm</div>
+        <div class="os" id="os">先選一句話術，看看陳總的內心 OS。</div>
+      </div></div>
+      <div><div class="script-list" id="scriptList"></div><div style="margin-top:22px"><figure style="margin:0"><div class="ph" data-img="IMG-014" style="--ar:16/9;--c:#7b5e48"></div><figcaption>當你的來電等於「帶來生意」，對方會期待你的聯絡。</figcaption></figure></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="steps5">
+  <div class="wrap">
+    <div class="kicker">模組二 ／ 生活化精準邀約五步驟</div>
+    <h2 class="t">五個步驟，把焦點留在對方身上</h2>
+    <div class="stepper">
+      <div class="steps" role="tablist" id="stepTabs"></div>
+      <div class="step-body" id="stepBody"></div>
+    </div>
+  </div>
+</section>
+
+<section class="station frost" id="gen">
+  <div class="wrap">
+    <div class="kicker ice">模組三 ／ 專屬條件邀約產生器</div>
+    <h2 class="t">讓對方覺得：「這是為我量身打造的」</h2>
+    <p class="intro">設定三到四個專屬門檻，精準創造專屬感。場合選「協會版」時，會自動拿掉 BNI 字眼，冷卻期內的夥伴也能用。</p>
+    <div class="card">
+      <form class="form" id="genForm" data-works-form="business-bni">
+        <label>對方稱呼<input name="name" value="林老闆"></label>
+        <label>對方產業<input name="job" value="室內設計師"></label>
+        <label>服務區域<input name="area" value="永康區"></label>
+        <label>年資門檻<input name="years" value="5 年以上"></label>
+        <label class="full">背書夥伴的資源<input name="asset" value="我們團隊裡有一位連鎖冷氣大廠的負責人，正在找長期配合的裝潢設計師"></label>
+        <label>語氣<select name="tone"><option value="biz">溫和商務</option><option value="strong">強勢引薦</option><option value="thanks">感恩回饋</option></select></label>
+        <label>場合<select name="mode"><option value="bni">BNI 正式分會（在籍會員）</option><option value="assoc">協會版（不提 BNI，冷卻期可用）</option></select></label>
+      </form>
+      <div class="out" id="genOut" aria-live="polite"></div>
+      <div class="out-bar"><button class="copy" data-copy-from="genOut">複製邀約劇本</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="ten">
+  <div class="wrap">
+    <div class="kicker">模組四 ／ 十大反直覺商戰思維</div>
+    <h2 class="t">翻開卡片，換一個腦袋開口</h2>
+    <p class="intro">正面是傳統思維的盲點，背面是反直覺的底層邏輯。</p>
+    <div class="flips" id="tenFlips"></div>
+  </div>
+</section>
+
+<section class="station tint" id="dual">
+  <div class="wrap">
+    <div class="kicker">模組五 ／ 雙軌邀約戰略</div>
+    <h2 class="t">籌備會找合夥人，例會借現成軍火庫</h2>
+    <div class="grid2">
+      <div class="card">
+        <figure style="margin:0 0 18px"><div class="ph" data-img="IMG-018" style="--ar:16/9;--c:#56708a"></div></figure>
+        <div class="kicker ice">籌備會 · 種子期</div>
+        <h3>從零到一的願景號召</h3>
+        <ul class="clean ice">
+          <li>邀約的本質是「尋找共同開創事業版圖的合夥人」</li>
+          <li>直指三大剛需：找客戶、找人才、找懂自己的伯樂</li>
+          <li>規則前置：每週準時出席、半年內不無故缺席三次、各行業僅限一名代表</li>
+          <li>把困難與承諾說在前面，反而篩出真正有格局的夥伴</li>
+        </ul>
+      </div>
+      <div class="card">
+        <figure style="margin:0 0 18px"><div class="ph" data-img="IMG-016" style="--ar:16/9;--c:#7a5a3e"></div></figure>
+        <div class="kicker">正式例會 · 成熟期</div>
+        <h3>90 分鐘的頂級商業秀</h3>
+        <ul class="clean">
+          <li>全球標準化流程，來賓的感官處於全開狀態</li>
+          <li>邀約者不必事前解說太多，只要把對方安全送進現場</li>
+          <li>扮演好「導遊」，帶來賓逐一認識各產業夥伴</li>
+          <li>讓整場氣場化解疑慮，由對方自己盤算價值</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="six">
+  <div class="wrap">
+    <div class="kicker">模組六 ／ 主題簡報六週看板</div>
+    <h2 class="t">尊榮日，從倒數第六週開始</h2>
+    <div class="split" style="margin-bottom:30px"><p class="intro" style="margin:0">5 到 8 分鐘的主題簡報，是全分會為你打造的「會員尊榮日」。勾選完成的任務會自動存在這台裝置上，照著六週排程走，專講當天才能座無虛席。</p><figure style="margin:0"><div class="ph" data-img="IMG-017" style="--ar:16/9;--c:#6e5640"></div></figure></div>
+    <div class="progress" aria-hidden="true"><i id="kbBar"></i></div>
+    <p style="font-size:20px;margin-top:-12px">完成 <b id="kbDone">0</b> / <span id="kbTotal">0</span> 項</p>
+    <div class="kanban" id="kanban"></div>
+    <div class="card" style="margin-top:30px">
+      <h3>三大名冊追蹤</h3>
+      <p class="muted" style="font-size:20px">A 類：必邀感恩客戶 · B 類：戰略供應廠商 · C 類：長期攻堅 VIP</p>
+      <div id="roster"></div>
+      <div class="btns" style="margin-top:16px;align-items:center"><button class="btn sm" id="addGuest">＋ 新增一位</button><span style="font-size:21px">預估出席率：<b id="rate" style="font:900 30px var(--serif);color:var(--red)">0%</b></span></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- =========================================================
+     VIEW 3 — 來賓回訪
+========================================================== -->
+<div class="view" id="view-follow" data-title="來賓回訪">
+<section class="hero station" style="border-top:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">來賓回訪 · 48 小時 SOP</div>
+      <h1>敢問<em>為什麼</em>，<br>才找得到真相。</h1>
+      <p class="sub">回訪不是推銷，是一次誠懇的參訪回饋。</p>
+      <p class="lead">來賓沒有當場申請，不代表失敗。在 48 小時內用前 10 秒定錨、誠懇問出真正原因，往往能排除「誤解制度」這類假性障礙。</p>
+      <div class="btns"><a class="btn primary" href="#tree">開始回訪演練 →</a><a class="btn" href="#obj">六大異議拆招</a></div>
+    </div>
+    <figure style="margin:0"><div class="ph" data-img="IMG-019" style="--ar:4/3;--c:#5e6f78"></div></figure>
+  </div>
+</section>
+
+<section class="station tint" id="prep">
+  <div class="wrap split">
+    <figure style="margin:0"><div class="ph" data-img="IMG-020" style="--ar:4/3;--c:#8b6a44"></div><figcaption>早餐名店 5 分鐘出餐，是因為清晨 4 點就備好料。</figcaption></figure>
+    <div>
+      <div class="kicker">01 ／ 前置備料</div>
+      <h2 class="t">回訪的成功，<br>在例會前就決定了</h2>
+      <p>來賓清晨 6 點半簽到時，敏感度處於全開狀態：接待人員的笑容、名片交換的流暢度、議程節奏、會場夥伴的層級，全都看在眼裡。</p>
+      <p>完整參與 90 分鐘的來賓，心裡已經開始盤算——這是溝通成本最低、最容易達成共識的黃金狀態。</p>
+      <div class="card" style="margin-top:18px;padding:22px">
+        <h3 style="font-size:23px">語言要正名</h3>
+        <p style="font-size:20px">廢止「締結組」「成交組」這類帶有掠奪感的稱呼，統一稱為<b>「來賓諮詢組」</b>。諮詢的本質是關懷與診斷。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="lock">
+  <div class="wrap">
+    <div class="kicker">02 ／ 現場鎖定 48 小時預約</div>
+    <h2 class="t">把「突兀的電話」變成「約好的回訪」</h2>
+    <p class="intro">回訪系統的核心，是問卷上<b>沒有勾選申請入會</b>（考慮中或無意願）的來賓。會議尾聲，諮詢人員不流露失望、不施壓，先約好時段：</p>
+    <div class="say">「陳總，非常感謝您今天撥冗蒞臨我們分會。我們非常重視每一位企業嘉賓的參訪體驗。現在即將進入交流用餐時間，我先陪同您享用早餐。因為您在問卷上勾選了『尚在考慮中』，我的職責是在會議結束後的 48 小時內，親自致電向您請教幾項參訪反饋。為了避免未經預約的通話對您的公務造成干擾，請問今天下午或明天上午，哪個時段方便我撥通 3 分鐘的簡短電話向您請教？」</div>
+    <button class="copy" data-copy-text="陳總，非常感謝您今天撥冗蒞臨我們分會。我們非常重視每一位企業嘉賓的參訪體驗。現在即將進入交流用餐時間，我先陪同您享用早餐。因為您在問卷上勾選了『尚在考慮中』，我的職責是在會議結束後的 48 小時內，親自致電向您請教幾項參訪反饋。為了避免未經預約的通話對您的公務造成干擾，請問今天下午或明天上午，哪個時段方便我撥通 3 分鐘的簡短電話向您請教？">複製這段話術</button>
+
+    <div class="card" style="margin-top:40px">
+      <h3>48 小時黃金窗口計算</h3>
+      <form class="form" style="max-width:640px" data-works-form="business-bni">
+        <label>例會星期<select name="item" id="mDay"><option value="2" selected>週二</option><option value="3">週三</option><option value="4">週四</option><option value="5">週五</option></select></label>
+        <label>例會開始時間<input name="extra1" type="time" id="mTime" value="07:00"></label>
+      </form>
+      <div class="window" id="window"></div>
+      <p class="note">錯過窗口拖到週末或下週，參訪熱情會冷卻，對話又回到陌生抗拒的狀態。</p>
+    </div>
+  </div>
+</section>
+
+<section class="station frost" id="anchor">
+  <div class="wrap">
+    <div class="kicker ice">03 ／ 前 10 秒定錨</div>
+    <h2 class="t">接起電話的人，心裡有五個問號</h2>
+    <p class="intro">點選左邊的問號，看看定錨話術是用哪一句解掉它。</p>
+    <div class="anchor">
+      <div class="qs" id="qs">
+        <button data-q="1" aria-pressed="false">他是誰？</button>
+        <button data-q="2" aria-pressed="false">他怎麼有我電話？</button>
+        <button data-q="3" aria-pressed="false">他要幹嘛？</button>
+        <button data-q="4" aria-pressed="false">他要聊多久？</button>
+        <button data-q="5" aria-pressed="false">他是不是要推銷？</button>
+      </div>
+      <div class="card"><div class="script-lines" id="lines">
+        <p data-a="1">「陳總您好，我是週二在【分會名稱】陪伴您的來賓接待專員【姓名】（【產業別】代表）。</p>
+        <p data-a="2 3">我之所以特地致電給您，是因為您週二前來參與了我們的商務晨會，</p>
+        <p data-a="2 5">並且在反饋問卷中特別提到希望對接【連鎖餐飲或裝潢設計】人脈。</p>
+        <p data-a="3 4 5">我身為您的專屬接待，依規定需向您進行一通三分鐘的簡短參訪回饋，</p>
+        <p data-a="4">請問您現在有三分鐘的時間嗎？」</p>
+      </div>
+      <div class="out-bar"><button class="copy" data-copy-text="陳總您好，我是週二在【分會名稱】陪伴您的來賓接待專員【姓名】（【產業別】代表）。我之所以特地致電給您，是因為您週二前來參與了我們的商務晨會，並且在反饋問卷中特別提到希望對接【連鎖餐飲或裝潢設計】人脈。我身為您的專屬接待，依規定需向您進行一通三分鐘的簡短參訪回饋，請問您現在有三分鐘的時間嗎？">複製定錨話術</button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="station" id="tree">
+  <div class="wrap">
+    <div class="kicker">04 ／ 48 小時回訪決策樹</div>
+    <h2 class="t">情境演練：會議後 36 小時</h2>
+    <p class="intro">陳總週二來參訪，問卷勾了「尚在考慮中」。你現在要撥電話給他，過三關。</p>
+    <div class="grid2">
+      <div class="chat" id="treeChat"></div>
+      <div>
+        <figure style="margin:0"><div class="ph" data-img="IMG-021" style="--ar:4/3;--c:#6f6a5e"></div><figcaption>回訪的本質是關懷與診斷，不是推銷。</figcaption></figure>
+        <div class="card" style="margin-top:22px"><h3>敢問背後的信念</h3><p style="font-size:20px">敢開口，是因為你相信平台具備完整的生態：商機、紀律、SOP、跨界廠商、人脈與培訓。提問不是為了強迫，而是挖出對方心中的真實障礙。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="station tint" id="obj">
+  <div class="wrap">
+    <div class="kicker">05 ／ 異議拆招庫</div>
+    <h2 class="t">六大經典異議，先診斷再回應</h2>
+    <div id="objList" style="max-width:980px"></div>
+  </div>
+</section>
+
+<section class="station" id="tub">
+  <div class="wrap split">
+    <div>
+      <div class="kicker">06 ／ 修補浴缸破洞</div>
+      <h2 class="t">每一次回訪，<br>都是一筆真相數據</h2>
+      <p>一個分會一年迎來 600 位來賓，卻始終無法有效轉化，就像一只漏水的浴缸——缺的是最後一哩路的反饋閉環。</p>
+      <p>廣泛收集「沒有申請的真實原因」，分會才能針對常見疑慮做系統化優化。</p>
+      <a class="btn" href="https://event.bymyway.com/curated/bni-gusest/" target="_blank" rel="noopener">完整來賓接待工作坊 ↗</a>
+    </div>
+    <figure style="margin:0"><div class="ph" data-img="IMG-022" style="--ar:4/3;--c:#4d6c7c"></div></figure>
+  </div>
+</section>
+</div>
+
+<!-- =========================================================
+     VIEW 4 — 假設前提
+========================================================== -->
+<div class="view" id="view-assume" data-title="你的假設前提對了嗎？">
+<section class="hero station" style="border-top:0">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">底層心法 · 銷售信念與假設前提</div>
+      <h1>你的假設<br>對了<em>嗎？</em></h1>
+      <p class="sub">假設前提決定行為，行為決定結果。</p>
+      <p class="lead">開口之前，你是不是已經替對方下了結論：「他很忙」「他不需要」「大老闆不會理我」？這一頁帶你拆掉錯誤假設，再用 168 小時審計器，看看你真正花了多少時間「談人才」。</p>
+      <div class="btns"><a class="btn primary" href="#abr">開始拆解 →</a><a class="btn" href="#audit">168 小時審計器</a></div>
+    </div>
+    <figure style="margin:0"><div class="ph" data-img="IMG-023" style="--ar:4/3;--c:#41606e"></div></figure>
+  </div>
+</section>
+
+<section class="station tint" id="abr">
+  <div class="wrap">
+    <div class="kicker">01 ／ 只換一格</div>
+    <h2 class="t">換掉假設，後面兩格跟著變</h2>
+    <div class="seg" role="group" aria-label="選擇情境" id="abrCase"></div>
+    <div class="abr" id="abrBox">
+      <div class="box"><small>1 · 假設前提</small><p id="abrA"></p></div><div class="arrow">➜</div>
+      <div class="box"><small>2 · 行為</small><p id="abrB"></p></div><div class="arrow">➜</div>
+      <div class="box"><small>3 · 結果</small><p id="abrR"></p></div>
+    </div>
+    <div class="btns" style="margin-top:22px"><button class="btn primary" id="abrFlip">換一個假設</button></div>
+  </div>
+</section>
+
+<section class="station" id="tesla">
+  <div class="wrap">
+    <div class="kicker">02 ／ 哲學基石</div>
+    <h2 class="t">同一個問題，「無解」和「有解」</h2>
+    <div class="split">
+      <div class="flips" style="grid-template-columns:1fr 1fr" id="teslaFlips"></div>
+      <figure style="margin:0"><div class="ph" data-img="IMG-024" style="--ar:4/3;--c:#6a5338"></div><figcaption>一個流傳很廣的故事：愛迪生修不好的發電機問題，特斯拉解開了。</figcaption></figure>
+    </div>
+    <div class="grid3" style="margin-top:40px">
+      <div class="card"><h3>行為二元動力</h3><p style="font-size:20px">人所有的決策只有兩個動力：追求更大的快樂，或逃離現有的痛苦。邀約時，不只說加入的好處，也讓對方看見「維持現狀」的代價。</p></div>
+      <div class="card"><h3>假設即信念定位</h3><p style="font-size:20px">當你相信分會能解決各行各業在客戶、人才、系統上的痛點，你就會相信渴望成長的老闆都需要它，開口自然有底氣。</p></div>
+      <div class="card"><h3>麥巴聖（不要算命）</h3><p style="font-size:20px">別憑外表斷定「他太忙，不需要」。看似光鮮的老闆，常深陷「想做大沒人手、想做好沒人才、想輕鬆沒系統」。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="station frost" id="seven">
+  <div class="wrap">
+    <div class="kicker ice">03 ／ 七個常見的錯誤假設</div>
+    <h2 class="t">先替來賓下判斷，就等於先關上門</h2>
+    <p class="intro">翻開每張卡看「換個角度想」。已翻開 <b id="sevenCount">0</b> / 7。</p>
+    <div class="flips" id="sevenFlips"></div>
+  </div>
+</section>
+
+<section class="station" id="eyes">
+  <div class="wrap">
+    <div class="kicker">04 ／ 看需求的高度</div>
+    <h2 class="t">你站的高度，決定你看得到的需求</h2>
+    <div class="split">
+      <div>
+        <div class="eyes" id="eyesBtns">
+          <button data-e="0" aria-pressed="true"><b>業務的眼光</b>只看到他要不要更多生意</button>
+          <button data-e="1" aria-pressed="false"><b>經理的眼光</b>看到管理、帶人上的需要</button>
+          <button data-e="2" aria-pressed="false"><b>董事長的眼光</b>看到文化、系統與接班傳承</button>
+        </div>
+        <div class="card swap" id="eyesOut" style="margin-top:20px"></div>
+      </div>
+      <figure style="margin:0"><div class="ph" data-img="IMG-026" style="--ar:4/5;--c:#4f5f6c"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="station tint" id="audit">
+  <div class="wrap">
+    <div class="kicker">05 ／ 老闆 168 小時審計器</div>
+    <h2 class="t">一週 168 小時，你花了幾小時「談人才」？</h2>
+    <p class="intro">人才不在人才市場，而在老闆的時間配置裡。拉動滑桿，照你真實的一週分配時間（總和必須是 168）。</p>
+    <div class="audit">
+      <div class="sliders" id="sliders"></div>
+      <div>
+        <div class="card">
+          <p style="margin:0">總計：<span class="total" id="tot">168</span> / 168 小時</p>
+          <div class="light" id="light"><i></i><div id="lightTxt"></div></div>
+        </div>
+        <figure style="margin:22px 0 0"><div class="ph" data-img="IMG-025" style="--ar:16/9;--c:#715a44"></div></figure>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:34px">
+      <a class="card" style="text-decoration:none;color:inherit" href="https://event.bymyway.com/curated/time-secret/" target="_blank" rel="noopener"><div class="kicker">延伸工作坊</div><h3>時間的秘密 ↗</h3><p style="font-size:20px">20 分鐘互動工作坊：時間無法管理，只能分配。</p></a>
+      <a class="card" style="text-decoration:none;color:inherit" href="https://event.bymyway.com/curated/bni-gusest/" target="_blank" rel="noopener"><div class="kicker">延伸工作坊</div><h3>你的假設對了嗎？完整版 ↗</h3><p style="font-size:20px">45 分鐘來賓接待互動教材，三單元三練習。</p></a>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- =========================================================
+     VIEW 5 — 影音資源
+========================================================== -->
+<div class="view" id="view-media" data-title="影音資源">
+<section class="station" style="border-top:0" id="videos">
+  <div class="wrap">
+    <div class="kicker">影音資源 · 大樹教練</div>
+    <h2 class="t" style="font-size:clamp(40px,5vw,64px)">看影片、聽 Podcast，<br>把心法練成直覺</h2>
+    <p class="intro">YouTube 影片點一下就在這裡播放；乾淨世界與 Podcast 會在新分頁開啟。</p>
+    <div class="media" id="mediaGrid">
+      <div class="mcard"><button class="thumb" data-yt="QR9sq-5HqE0" aria-label="播放：BNI如何邀請來賓"><img src="assets/yt-QR9sq-5HqE0.jpg" alt="" loading="lazy"></button><div class="meta"><small>邀請來賓心法 · YouTube</small><h4>BNI 如何邀請來賓</h4><p>邀約的心法與實戰步驟。</p></div></div>
+      <div class="mcard"><button class="thumb" data-yt="-PdLpwXlLgs" aria-label="播放：用系統激發邀約潛力"><img src="assets/yt-PdLpwXlLgs.jpg" alt="" loading="lazy"></button><div class="meta"><small>用系統約來賓 · YouTube</small><h4>用系統激發邀約潛力</h4><p>大樹教練：讓邀約變成一套系統。</p></div></div>
+      <div class="mcard"><button class="thumb" data-yt="Z2yMsDBtDL0" aria-label="播放：十項指導原則"><img src="assets/yt-Z2yMsDBtDL0.jpg" alt="" loading="lazy"></button><div class="meta"><small>YouTube</small><h4>十項指導原則</h4><p>吳大樹教練。</p></div></div>
+      <a class="mcard" href="https://www.ganjingworld.com/s/BjEWYEpy70" target="_blank" rel="noopener"><span class="thumb"><img src="assets/gjw-assume.jpg" alt="" loading="lazy"></span><div class="meta"><small>乾淨世界 ↗</small><h4>你的假設對了嗎？</h4><p>假設前提決定行為，行為決定結果。</p></div></a>
+      <a class="mcard" href="https://www.ganjingworld.com/s/7Dyn180nVz" target="_blank" rel="noopener"><span class="thumb"><img src="assets/gjw-invite.jpg" alt="" loading="lazy"></span><div class="meta"><small>乾淨世界 ↗</small><h4>神奇的邀約（大樹教練字幕版）</h4><p>邀約技巧完整示範。</p></div></a>
+      <a class="mcard" href="https://www.ganjingworld.com/s/xNJzAvoW6K" target="_blank" rel="noopener"><span class="thumb"><img src="assets/gjw-vcp.jpg" alt="" loading="lazy"></span><div class="meta"><small>乾淨世界 ↗</small><h4>什麼是 VCP 流程？</h4><p>BNI 創辦人 Dr. Ivan Misner。</p></div></a>
+    </div>
+    <a class="card" href="https://player.soundon.fm/p/619e1f9f-5a32-4fab-bd91-65c980b7ae18" target="_blank" rel="noopener" style="margin-top:28px;display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center;text-decoration:none;color:inherit">
+      <img src="assets/podcast.jpg" alt="Podcast《教練都在想什麼？》封面" style="border-radius:12px" loading="lazy">
+      <div><div class="kicker">Podcast · SoundOn ↗</div><h3 style="font-size:30px">教練都在想什麼？</h3><p style="margin:0">聽完你的商務能力就會增加的神奇 Podcast。</p></div>
+    </a>
+    <p class="note">更多影片連結會陸續補上。</p>
+  </div>
+</section>
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <h3>友善連結</h3>
+    <p style="color:#b9ae9c;margin:0">大樹教練的其他互動教材與學習資源</p>
+    <nav class="links" aria-label="友善連結">
+      <a href="https://event.bymyway.com/curated/bni-gusest/" target="_blank" rel="noopener"><b>你的假設對了嗎？</b>來賓接待互動教材 ↗</a>
+      <a href="https://event.bymyway.com/curated/time-secret/" target="_blank" rel="noopener"><b>時間的秘密</b>20 分鐘互動工作坊 ↗</a>
+      <a href="https://event.bymyway.com/curated/rongtree-sop/" target="_blank" rel="noopener"><b>榮樹下 SOP</b>來賓邀約與訊息範本 ↗</a>
+      <a href="https://player.soundon.fm/p/619e1f9f-5a32-4fab-bd91-65c980b7ae18" target="_blank" rel="noopener"><b>教練都在想什麼？</b>Podcast ↗</a>
+      <a href="https://youtu.be/QR9sq-5HqE0" target="_blank" rel="noopener"><b>BNI 如何邀請來賓</b>YouTube ↗</a>
+      <a href="https://youtu.be/-PdLpwXlLgs" target="_blank" rel="noopener"><b>用系統激發邀約潛力</b>YouTube ↗</a>
+    </nav>
+    <div class="credit">
+      <span>本網頁由 <strong>TAVA AI</strong> 製作 · 內容來源：<strong>大樹教練</strong>培訓內容</span>
+      <span>BNI 冷卻期標準話術 SOP · 夥伴內部使用</span>
+    </div>
+  </div>
+</footer>
+
+<div class="pres-nav" id="presNav"><span id="presCount">1 / 1</span><button id="presPrev">上一站</button><button id="presNext">下一站</button></div>
+<div class="toast" id="toast" role="status">已複製 ✓</div>
+<script src="images.js"></script>
+<script src="app.js"></script>
+<script src="/static/works-form.js" defer></script>
+</body>
+</html>
